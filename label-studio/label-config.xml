@@ -1,0 +1,14 @@
+<View>
+  <Image name="image" value="$image" maxWidth="100%" zoom="true" zoomControl="true" />
+  <RectangleLabels name="bib_region" toName="image">
+    <Label value="Читаемый номер" />
+    <Label value="Нечитаемый номер" />
+  </RectangleLabels>
+  <TextArea name="bib_number" toName="image" perRegion="true"
+            editable="true" maxSubmissions="1" rows="1"
+            placeholder="Цифры номера, например 007" />
+  <Choices name="frame_status" toName="image" choice="single" required="true">
+    <Choice value="Номера размечены" />
+    <Choice value="Стартовых номеров нет" />
+  </Choices>
+</View>
