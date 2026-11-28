@@ -30,6 +30,7 @@ class Reading:
     number: str
     box: tuple[float, float, float, float]
     score: float
+    proposal_index: int
 
 
 def crop_bounds(box, width, height, padding=0):
@@ -69,14 +70,14 @@ class ContextOCR:
         with Image.open(photo) as source:
             image = source.convert("RGB")
         readings = []
-        for proposal in proposals:
+        for index, proposal in enumerate(proposals):
             bounds = crop_bounds(proposal["box"], *image.size)
             padded = crop_bounds(bounds, *image.size, padding=0.20)
             bgr = np.asarray(image.crop(padded))[:, :, ::-1].copy()
-            readings.extend(self._read_crop(bgr, *padded[:2]))
+            readings.extend(self._read_crop(bgr, *padded[:2], index))
         return *image.size, readings
 
-    def _read_crop(self, bgr, left, top):
+    def _read_crop(self, bgr, left, top, proposal_index):
         original = self.engine.load_img(bgr)
         image, operations = self.engine.preprocess_img(original)
         image, operations = apply_vertical_padding(
@@ -102,4 +103,4 @@ class ContextOCR:
             x, y = polygon[:, 0], polygon[:, 1]
             box = (float(x.min()) + left, float(y.min()) + top,
                    float(x.max()) + left, float(y.max()) + top)
-            yield Reading(number, box, float(score))
+            yield Reading(number, box, float(score), proposal_index)

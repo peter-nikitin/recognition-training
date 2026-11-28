@@ -1,0 +1,808 @@
+{
+  "schema_version": 1,
+  "dataset_id": "krylatskoye-helmet-holdout-100-e0d3ece07619",
+  "event_id": 16,
+  "target": "readable_helmet_start_number",
+  "frames": [
+    {
+      "frame_id": "1e613b88159148a7be2d2b6dae69b89a",
+      "filename": "DSC_8535.jpg",
+      "path": "1e613b88159148a7be2d2b6dae69b89a.jpg",
+      "sha256": "482978996b543515a3df2109eae326c2402f76a23a4d3fe774c3f3242de62c82",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "480e63de0fa44dc2b9de2fa956729607",
+      "filename": "DSC_8991.jpg",
+      "path": "480e63de0fa44dc2b9de2fa956729607.jpg",
+      "sha256": "c41d971a410bfd1854d7b6264d551bd9a394ae77b53668a84c3da0b2e56ba5c0",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "2081fbd324f24c0994a69d08f3bb4491",
+      "filename": "DSC_9156.jpg",
+      "path": "2081fbd324f24c0994a69d08f3bb4491.jpg",
+      "sha256": "dd2bebd20e9aee298beea6dcac2f0162972bebcf4cb30b6fa02502b0c4805f65",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "11e3ec5d797a4af5915e653b2070cea2",
+      "filename": "DSC_9293.jpg",
+      "path": "11e3ec5d797a4af5915e653b2070cea2.jpg",
+      "sha256": "c761784054398cf3ca3f83ac74e07f756627a351c3b5435904c881bc68d2b188",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "8d0b89c738f7488b9506503db282bcff",
+      "filename": "DSC_9365.jpg",
+      "path": "8d0b89c738f7488b9506503db282bcff.jpg",
+      "sha256": "91bc7fae345ba623aed59a0258004fffb710c0b7d10011ee2702429714592c4d",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "7f7d74ce0dc44fc4adcbc6e23afebb11",
+      "filename": "DSC_9666.jpg",
+      "path": "7f7d74ce0dc44fc4adcbc6e23afebb11.jpg",
+      "sha256": "f2fef9f4e173b8bdc97b8fd64ba7eea13e3ba0a3df3c78ffa15fb1722b357f94",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "e854cacc73974a079d91143fd1ce208a",
+      "filename": "DSC_9714.jpg",
+      "path": "e854cacc73974a079d91143fd1ce208a.jpg",
+      "sha256": "3e817e3cf044e3cfbfd2c6bd278050dfc1f474a13354b0d5a21643571a9a0a04",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "36628f8f7c0e4d1cbf0f32ab6f3a74df",
+      "filename": "DSC_9790.jpg",
+      "path": "36628f8f7c0e4d1cbf0f32ab6f3a74df.jpg",
+      "sha256": "22d0b0984494cbe3a429f4a3446960d247da33dd0c0a745ffd06d89cb3b9ed92",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "cc20ae7f8d26412db2b095baa817a969",
+      "filename": "DSC_9910.jpg",
+      "path": "cc20ae7f8d26412db2b095baa817a969.jpg",
+      "sha256": "8f2df1508f79d6495120adb8444a7216e82f0030d8a5d6d97e3c39a3fff269b3",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "13988f2a773e4216a33fb355f564d0bb",
+      "filename": "DSC_0037.jpg",
+      "path": "13988f2a773e4216a33fb355f564d0bb.jpg",
+      "sha256": "9d6063286b6924e6d93bff16d79698f23ce2b26513fadd88274efdbe06af70f3",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "f599d5a046da4f63b25db59e68d57a8a",
+      "filename": "DSC_0097.jpg",
+      "path": "f599d5a046da4f63b25db59e68d57a8a.jpg",
+      "sha256": "6e684fcd9deb2797ec8a5e65464033230cc61b12fe842c530a90393ca996cca4",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "c719f8fc21b14ca4a4ebbef0508ce66c",
+      "filename": "DSC_0215.jpg",
+      "path": "c719f8fc21b14ca4a4ebbef0508ce66c.jpg",
+      "sha256": "6be227a81be64272438f82ec1df31d4dd1114b7d82392e00e04d178c1fe48b86",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "601e695f04fd41639e5446d99f45679e",
+      "filename": "DSC_0652.jpg",
+      "path": "601e695f04fd41639e5446d99f45679e.jpg",
+      "sha256": "bc59c6cca9ac62e61aaea28ad351bd64517cf6b1eaa08c64030d19782a59f4e5",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "ff3dff06436f4b3194e2bdbe8c92de36",
+      "filename": "DSC_0821.jpg",
+      "path": "ff3dff06436f4b3194e2bdbe8c92de36.jpg",
+      "sha256": "2b77b0e54ea5ff50c121bdb10c22f11a14904c35e9dd9e746f2088abfc2eaadd",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "72afedee790c4196a3df1e62b413ea2d",
+      "filename": "DSC_0872.jpg",
+      "path": "72afedee790c4196a3df1e62b413ea2d.jpg",
+      "sha256": "5ba40c59194292ebd7860ec7321360d407ecd0ad2ee91a4c3973a340a1ce04d7",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "58d422b88740489db8a788a0cfed8c42",
+      "filename": "DSC_0974.jpg",
+      "path": "58d422b88740489db8a788a0cfed8c42.jpg",
+      "sha256": "75d7cc6ec009d095c1602a1078711cd4d5eac020637892f02e03f5fc2506afec",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "3fd1a77d29f8402d8cb1186459a84bdf",
+      "filename": "DSC_1079.jpg",
+      "path": "3fd1a77d29f8402d8cb1186459a84bdf.jpg",
+      "sha256": "988c546c012e693df6a95b2113ed61e0b03b50efbab1665496dea6c09f5b856a",
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "frame_id": "3dab5596de7f4a57bff8964eac91538c",
+      "filename": "DSC_1332.jpg",
+      "path": "3dab5596de7f4a57bff8964eac91538c.jpg",
+      "sha256": "6cac198a28eef5482ad606aff754dcc4b2fa5dc61e0c41fc6068e165ced08b9e",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "f613cb4f9ee14b85a38fb032ea522de8",
+      "filename": "DSC_1584.jpg",
+      "path": "f613cb4f9ee14b85a38fb032ea522de8.jpg",
+      "sha256": "2714f7090b5a81341690a80ceaab961ec16d193ea365e7956f914466edf4feb6",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "c5a165785ae04ac9ab51bc09c8ef3207",
+      "filename": "DSC_1682.jpg",
+      "path": "c5a165785ae04ac9ab51bc09c8ef3207.jpg",
+      "sha256": "ecf90915e83af1d5ac218a8eaf4a5ed4d172dd92d3a5237d6cd6fd782701671e",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "060aac4b7ce344db8c09461f9295e05c",
+      "filename": "DSC_1781.jpg",
+      "path": "060aac4b7ce344db8c09461f9295e05c.jpg",
+      "sha256": "c329015216ecade12ad4eddcf9f2b6af15b852b518cd7b399a2c70ea6541db68",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "03318127bdd94973b8deeed229f28d0a",
+      "filename": "DSC_1787.jpg",
+      "path": "03318127bdd94973b8deeed229f28d0a.jpg",
+      "sha256": "cda3e89ec4d15296933f9d05061496d7243412e92e24c60db231fe6acf889ce8",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "8fad6b8c4db84d1993dbffbf84e1aa4a",
+      "filename": "DSC_1830.jpg",
+      "path": "8fad6b8c4db84d1993dbffbf84e1aa4a.jpg",
+      "sha256": "30e248a7573aa0e08b07d0ce96720db5c971d86420e2c37666fe791d1e20a21f",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "8ea98dfd26ba4c0888b4dd09fc876772",
+      "filename": "DSC_1939.jpg",
+      "path": "8ea98dfd26ba4c0888b4dd09fc876772.jpg",
+      "sha256": "82ab7a3c66e22269f3215f382590b5ca88b664f1d983e05d50a777aa2d6a905e",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "5743927abcda4d0c8519da670cc7df0f",
+      "filename": "DSC_2024.jpg",
+      "path": "5743927abcda4d0c8519da670cc7df0f.jpg",
+      "sha256": "ebe15bebe2ab0e4c5bac9b3f702bebb6833f6d959960df0f2f9429192e6ba6f3",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "e55f6837c7dc4376a03d820ba89e3672",
+      "filename": "DSC_2109.jpg",
+      "path": "e55f6837c7dc4376a03d820ba89e3672.jpg",
+      "sha256": "3c9f8cee9867575d869f71a97baaeda35a574c08b13ce0715240f278949e4a9c",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "d420cd7c8b904c4ca8be64086d6c19ef",
+      "filename": "DSC_2191.jpg",
+      "path": "d420cd7c8b904c4ca8be64086d6c19ef.jpg",
+      "sha256": "150f4ae47ddcb2b3895bfe974f570934ebdb90935b12cb24fe9f60520514c675",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "868dd256ea294e9ba64a809c5a62b948",
+      "filename": "DSC_2277.jpg",
+      "path": "868dd256ea294e9ba64a809c5a62b948.jpg",
+      "sha256": "6411b985c988ec1562dfc9abaa3a9f6e3ef142ea85e8c92d7bca3bbdffcda028",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "fb0bfe4f8b9f4e1a8d136ab40843421d",
+      "filename": "DSC_2361.jpg",
+      "path": "fb0bfe4f8b9f4e1a8d136ab40843421d.jpg",
+      "sha256": "1ab4ec50dc522e79c744f32c27f238c680d5cf4a5526446637f52985fa7f6f1d",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "8cf6027cb36544d0ba0a080639134145",
+      "filename": "DSC_2534.jpg",
+      "path": "8cf6027cb36544d0ba0a080639134145.jpg",
+      "sha256": "5b293a2fdc786ad912c6de8c16cc930fbbbb40caada8b7ea0caf56b88d70b307",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "1bb18cd0e18e48f996f1ff366066d1aa",
+      "filename": "DSC_2658.jpg",
+      "path": "1bb18cd0e18e48f996f1ff366066d1aa.jpg",
+      "sha256": "56d1748e11129f888804a1f35f56107041fb0f2eccf99d1b88483d93085bf61e",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "37d0283078404c57a8ea665efa5ebdba",
+      "filename": "DSC_2746.jpg",
+      "path": "37d0283078404c57a8ea665efa5ebdba.jpg",
+      "sha256": "ab49de226b1dda4f020a63d7d7bf91300794ff9e77b6df9c3c62408a3b5fedaf",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "35f0a4766c8d4cfd908862c199af515e",
+      "filename": "DSC_2868.jpg",
+      "path": "35f0a4766c8d4cfd908862c199af515e.jpg",
+      "sha256": "dc79987eb20f646142eebb2123f36a7d7c29f543c6494b9230226ca6835c4689",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "28568f3e9a8c4d7ea2284715b29b8a48",
+      "filename": "DSC_3000.jpg",
+      "path": "28568f3e9a8c4d7ea2284715b29b8a48.jpg",
+      "sha256": "bea3370c4a9a99a881967d3c66b333de2c5e3e5f54cd3c75bb3ad8eed95aa492",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "519444225b5c48e8befab8987f0607fe",
+      "filename": "MIR_6872.jpg",
+      "path": "519444225b5c48e8befab8987f0607fe.jpg",
+      "sha256": "9caea02a517bef5d5cb029f9170b89913ed6742943b2548c9520e5627037724b",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "4f4a09f63b8248859fca4abe7118f6cb",
+      "filename": "MIR_6994.jpg",
+      "path": "4f4a09f63b8248859fca4abe7118f6cb.jpg",
+      "sha256": "58c1486ca78ea2624bfcf2142a8114b9175eecd2cf46bf3944b2a4db84a22b76",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "a3868e3812ff4fe19f29007bfa90436d",
+      "filename": "MIR_7009.jpg",
+      "path": "a3868e3812ff4fe19f29007bfa90436d.jpg",
+      "sha256": "a5a84762311003363ad1819d6bd760c7b1bb667b5dd0a95473d955acd66fbc53",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "370506038600427ea32fda991f1c3e8a",
+      "filename": "MIR_7026.jpg",
+      "path": "370506038600427ea32fda991f1c3e8a.jpg",
+      "sha256": "2b1920aa2a0001546040f733e5d101ab77fd25aa7f89e7f966db2b7cb21c1a42",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "1968495d69b9413c8b4541a2a4b02604",
+      "filename": "MIR_7154.jpg",
+      "path": "1968495d69b9413c8b4541a2a4b02604.jpg",
+      "sha256": "e8bf9a62f84f64800309d28b64feb5f70f60a4afa5af1ca7a763d95bf64a860a",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "d05898fae6664baea07b3b1a4f2eceed",
+      "filename": "MIR_7373.jpg",
+      "path": "d05898fae6664baea07b3b1a4f2eceed.jpg",
+      "sha256": "7762006443cabcdcc72ef581397df30367da340e91a20808d3e2b0b55641f88b",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "2dd155a9e1d141479fdba2abe69291c8",
+      "filename": "MIR_7594.jpg",
+      "path": "2dd155a9e1d141479fdba2abe69291c8.jpg",
+      "sha256": "8341be32c85d8d5e210e1eb823e325ddce6595a69463ea8e5c21774f24ec6271",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "cdd3c4ac9243440a9e5e0668b9bc919e",
+      "filename": "MIR_7710.jpg",
+      "path": "cdd3c4ac9243440a9e5e0668b9bc919e.jpg",
+      "sha256": "f45873f7dee3ed6544b9a017a4ee8ffbebaa508b2b85ccc2628ba3397fba6f1b",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "c3139a67aecf4542854c0f513f914018",
+      "filename": "MIR_8156.jpg",
+      "path": "c3139a67aecf4542854c0f513f914018.jpg",
+      "sha256": "314b65cc9149e7417924af55cb58d3989444d3f835397578112e885aefcae117",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "d4a0036afcf040dcb8ca7026f6106711",
+      "filename": "MIR_8372.jpg",
+      "path": "d4a0036afcf040dcb8ca7026f6106711.jpg",
+      "sha256": "ebddb4bc95741818dc7c844d34af9285f2f402ce2e64c51c61278a14cbbe9a6a",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "164bf6bb3682467880f855363febb082",
+      "filename": "MIR_8797.jpg",
+      "path": "164bf6bb3682467880f855363febb082.jpg",
+      "sha256": "7e73259cd64aa0ac5eefe9f8e80853e98ee619f6014128d5ad365689d8b472c2",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "791afa3211ea4abab2b30fd4dba2230f",
+      "filename": "MIR_9122.jpg",
+      "path": "791afa3211ea4abab2b30fd4dba2230f.jpg",
+      "sha256": "843703ff65ef23c84796fdfe5970ecf509f612ae359580609eac18d82f14a878",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "a112d2b3279b457bb29cf857ce9ca2ad",
+      "filename": "MIR_9335.jpg",
+      "path": "a112d2b3279b457bb29cf857ce9ca2ad.jpg",
+      "sha256": "fd29b9a7d55cbe9aa281d2eb254f07f163fd3e2a29ffb875ce27638a30a41c0d",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "45088dc59a614ce39baa30f5a17d088c",
+      "filename": "MIR_0058.jpg",
+      "path": "45088dc59a614ce39baa30f5a17d088c.jpg",
+      "sha256": "fb6306ec088c04f9af49580a717dd341d4253e6657e698d4daaf856c65f9f797",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "a361247c996d4e6cb5ab181b2e1167f8",
+      "filename": "MIR_0260.jpg",
+      "path": "a361247c996d4e6cb5ab181b2e1167f8.jpg",
+      "sha256": "76a28c9c6df0224627aa04e27589b7391e8f7fa8fb03a275718a5411cf7c84ea",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "703beb373c1f4090a303e0629563bc3d",
+      "filename": "MIR_0465.jpg",
+      "path": "703beb373c1f4090a303e0629563bc3d.jpg",
+      "sha256": "4aeed90ad3ede8624376e55326a09f0fabe1930d1e751fcf54c8bd07cf71d14d",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "e486b00a0ade49dda001c94ee3a68084",
+      "filename": "MIR_0523.jpg",
+      "path": "e486b00a0ade49dda001c94ee3a68084.jpg",
+      "sha256": "1b737dd2a5f2e78fa3c3bd5a1d679a685261650f1805401de2925660ddab80f7",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "3c45e7635fc94644a58428a6e0524e69",
+      "filename": "MIR_0730.jpg",
+      "path": "3c45e7635fc94644a58428a6e0524e69.jpg",
+      "sha256": "50ba09521259f64319470f05b20cdaadfaea2ff122717dc969fde27cf95a56c1",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "d16bc45b514842469164a9f9bb7f9c2e",
+      "filename": "MIR_0928.jpg",
+      "path": "d16bc45b514842469164a9f9bb7f9c2e.jpg",
+      "sha256": "9f162791b80603078eb6673464ddee092284e3e270ad94a894bd51a50711a177",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "735641407cec4830b1c7422308a2264d",
+      "filename": "MIR_0933.jpg",
+      "path": "735641407cec4830b1c7422308a2264d.jpg",
+      "sha256": "5758c3014b823cd2c1af53359f28e913f5e656de541e04c8779f6cbc333462c9",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "dda4961ab8544303a85c134986760f2c",
+      "filename": "MIR_1068.jpg",
+      "path": "dda4961ab8544303a85c134986760f2c.jpg",
+      "sha256": "8a40e88e3754ba5c02ff0018ac43b18b3496bbe4aca49c8d430965fda21a2058",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "4635985cb77f44b6a82483a0131c1628",
+      "filename": "MIR_1565.jpg",
+      "path": "4635985cb77f44b6a82483a0131c1628.jpg",
+      "sha256": "fdcb5594d6f59f13b478c8cc43031fe639e424d2462a861e1a375d63e17be807",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "07c46ca48ee946a18c3732d5e25efbb7",
+      "filename": "MIR_1642.jpg",
+      "path": "07c46ca48ee946a18c3732d5e25efbb7.jpg",
+      "sha256": "b4baf312998e95ee727b084015d37528e815d9bb763172c4fc28a39109c60df4",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "d65194181b62440aa5ef177d24d04d2a",
+      "filename": "MIR_1703.jpg",
+      "path": "d65194181b62440aa5ef177d24d04d2a.jpg",
+      "sha256": "dd0a8deb841690993be8d25b981fefd58ded4c2201d315d2e122e509b279c270",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "9e7102e02f684e35bc0148f69ed8d8cc",
+      "filename": "MIR_2007.jpg",
+      "path": "9e7102e02f684e35bc0148f69ed8d8cc.jpg",
+      "sha256": "30e9665dacf96d4765c3d6231963ecf0857e9233afd1e1156e757935fb0b3f5f",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "79781af7dfe143fda1825bb87c016fd6",
+      "filename": "MIR_2043.jpg",
+      "path": "79781af7dfe143fda1825bb87c016fd6.jpg",
+      "sha256": "b8d9a718d3510747e8d0db6531e3ab6dc7805ae13f42a32e8479c90c622d43ad",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "3dca75f0c69147cd8e13e3f7a51030cf",
+      "filename": "MIR_2149.jpg",
+      "path": "3dca75f0c69147cd8e13e3f7a51030cf.jpg",
+      "sha256": "24da4a851825a79656e0caba5b2508263e7a4e4a12f90f9c111ec3eb8dee3e72",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "7d9fbefa5ce24ad69845a43dbe415c19",
+      "filename": "MIR_2253.jpg",
+      "path": "7d9fbefa5ce24ad69845a43dbe415c19.jpg",
+      "sha256": "0b210769f60db3caed883f5bb388500eb1280bae219f2253502af87cc5c7abf9",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "67ca458029ce4a15a895870b911d8644",
+      "filename": "MIR_2289.jpg",
+      "path": "67ca458029ce4a15a895870b911d8644.jpg",
+      "sha256": "1a29f3caceb2abbc407209ae4f92f4f3a90c34fef91f51d9da922e4810c06d1c",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "19948ee36ced4720831231d8cb33ab13",
+      "filename": "MIR_2382.jpg",
+      "path": "19948ee36ced4720831231d8cb33ab13.jpg",
+      "sha256": "84a8cff8db2d480d16592df8e9ed893efc4589e98b60afa15e5db75191a8fac3",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "bcb5099952fb4c6ab13a22c00532fc04",
+      "filename": "MIR_2585.jpg",
+      "path": "bcb5099952fb4c6ab13a22c00532fc04.jpg",
+      "sha256": "2f30e5d6b99d67c418a4f6c14eeb487345b4fa2a9827cec4673aef2f425674e2",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "d8acec22c4124dae8b5d6e21a3a8dcef",
+      "filename": "MIR_2684.jpg",
+      "path": "d8acec22c4124dae8b5d6e21a3a8dcef.jpg",
+      "sha256": "a6655a751e5765aeab9d7579538913063ede3845dbabe28bdc09b84f07d5fe5c",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "43eb3dd5c0e04a8098b237b66da55c15",
+      "filename": "MIR_2787.jpg",
+      "path": "43eb3dd5c0e04a8098b237b66da55c15.jpg",
+      "sha256": "4ff70b41c61578b8cc134934b114d2f7325bcafd6717f5a459342dd8c05a5a3c",
+      "width": 1066,
+      "height": 1600
+    },
+    {
+      "frame_id": "38685d1e04664c8a90b0360de3bb63d3",
+      "filename": "00031_Vlad.jpg",
+      "path": "38685d1e04664c8a90b0360de3bb63d3.jpg",
+      "sha256": "3c3d3f18ba505c23ce54c6b2b423eb3f5d75ad9a832322466aff10512deb8e02",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "frame_id": "02174a0d296c42498bdd32208265b523",
+      "filename": "00109_Vlad.jpg",
+      "path": "02174a0d296c42498bdd32208265b523.jpg",
+      "sha256": "451a5b28009aafd434f8a3ab09bfd291e43dcfb35c7915163bc5a27317a58479",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "287702d2e8f8405a969990f71458f77e",
+      "filename": "00250_Vlad.jpg",
+      "path": "287702d2e8f8405a969990f71458f77e.jpg",
+      "sha256": "cd529ad72fa4c54ac38476ba54633f90d3ef3f86fc86041cb4ff5a0146a7eef1",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "7bea5f9bbca84a7299f0be31cb8a0a9d",
+      "filename": "00504_Vlad.jpg",
+      "path": "7bea5f9bbca84a7299f0be31cb8a0a9d.jpg",
+      "sha256": "42e4e73018cc6cc9d6bbd45cd28411478cb0d2d47a9588079fff492c4216d651",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "cc928b298caf4dd59933b012441d2cf7",
+      "filename": "00673_Vlad.jpg",
+      "path": "cc928b298caf4dd59933b012441d2cf7.jpg",
+      "sha256": "62b80a892882b80338ad9aca0f662f9add9addfcf567b4e2962e228bc0fad0ac",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "76933d484a25416fbfa908c336fe81bc",
+      "filename": "00844_Vlad.jpg",
+      "path": "76933d484a25416fbfa908c336fe81bc.jpg",
+      "sha256": "09b73cb6bfee1c95b79502069b03e0b9d8ab0f58fa47127c96f42f74e74e96d0",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "43ad81406d344bebb02853389917d8bf",
+      "filename": "01009_Vlad.jpg",
+      "path": "43ad81406d344bebb02853389917d8bf.jpg",
+      "sha256": "7dea19b961fcd905f7b2e1cbbf365450af806538f1becced8395242a329cdef8",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "1b5ad53bbe494a4f991d8bd3394a9ee0",
+      "filename": "01254_Vlad.jpg",
+      "path": "1b5ad53bbe494a4f991d8bd3394a9ee0.jpg",
+      "sha256": "91ba81112ea5e1168e3cf07b2e9a9d681fb0d4feb5cd0fd596eaedef17cfc5a2",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "648e690fe2784dafbc09079c53774ef9",
+      "filename": "01416_Vlad.jpg",
+      "path": "648e690fe2784dafbc09079c53774ef9.jpg",
+      "sha256": "e876d06a7187858288e4cc71dd6cadfe191a6348139dd1def7f20a6bf15a5704",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "0360d9c5554743e085d26860239f9c24",
+      "filename": "01822_Vlad.jpg",
+      "path": "0360d9c5554743e085d26860239f9c24.jpg",
+      "sha256": "79f0887ad97087b9275dfd5c1e8d126eeb093749dbc792b9da95c2ca72d1b261",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "9339ba21ff4b4d7a97ab422b5281ef32",
+      "filename": "01979_Vlad.jpg",
+      "path": "9339ba21ff4b4d7a97ab422b5281ef32.jpg",
+      "sha256": "ce90bb099674f1b41c90b5b2bda3f94bddaa048b417e74c146beb69fdc572ca1",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "8ed62246a46049429a287e5bf3a06f94",
+      "filename": "02143_Vlad.jpg",
+      "path": "8ed62246a46049429a287e5bf3a06f94.jpg",
+      "sha256": "a894a3bd9af36319233992b87228d4b2bc78c7d361e59babfd216450125b824d",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "b0f8a867eaaf48eb97b3d0a24b5bb354",
+      "filename": "02526_Vlad.jpg",
+      "path": "b0f8a867eaaf48eb97b3d0a24b5bb354.jpg",
+      "sha256": "66af66faa057bf986f9c2304764b3660fbfdbd6f46972d689a4dd8b6b6cb8dcf",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "1ec0dbcbfc71408399f5ab25adf092c0",
+      "filename": "02740_Vlad.jpg",
+      "path": "1ec0dbcbfc71408399f5ab25adf092c0.jpg",
+      "sha256": "8d62d0746e8b26d6662bc541fc03bb98f1396201fcbdf77e8a0d2d00902eaf71",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "96d3f20cdb2046a284b8baba75b79fcf",
+      "filename": "02879_Vlad.jpg",
+      "path": "96d3f20cdb2046a284b8baba75b79fcf.jpg",
+      "sha256": "3918bb70a8239a6f172146d90662b77e27445af8cda28d29577b0fbf181f6239",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "35839deeaf8c4934a6ccb191c2a4b4e6",
+      "filename": "03160_Vlad.jpg",
+      "path": "35839deeaf8c4934a6ccb191c2a4b4e6.jpg",
+      "sha256": "d76c57ae1c871909935432e2e5c0fd6cc3d597d72adc4e9c0d8af2a2eef01fce",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "33866f79ef91443d84f85aa8dc085af7",
+      "filename": "03234_Vlad.jpg",
+      "path": "33866f79ef91443d84f85aa8dc085af7.jpg",
+      "sha256": "59667dab6c9bb514859e696a9e55afa98cf18d1900b69951eddbc2f57bdc4500",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "9555536e6c8148238693626de211f8a4",
+      "filename": "03433_Vlad.jpg",
+      "path": "9555536e6c8148238693626de211f8a4.jpg",
+      "sha256": "df629619340acb6dab2debfcdb5cb0ff11eacd871655251959ecc3a6d18bffdc",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "c7dcc3a0b7674b28b8849ab50e2c984b",
+      "filename": "03575_Vlad.jpg",
+      "path": "c7dcc3a0b7674b28b8849ab50e2c984b.jpg",
+      "sha256": "9748079edc884f4c985c3b579b28ed7349b7b482f92bdfc5026bcfe8b5c7d469",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "1655c3d1ff024e09a8af07e5c1f85b40",
+      "filename": "03646_Vlad.jpg",
+      "path": "1655c3d1ff024e09a8af07e5c1f85b40.jpg",
+      "sha256": "1195ae68192d554158c82fe490967bacfe765d5da77bf631b1e5db91700a29c0",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "c778f4a19bdb47329417f93c93ff5c60",
+      "filename": "03787_Vlad.jpg",
+      "path": "c778f4a19bdb47329417f93c93ff5c60.jpg",
+      "sha256": "659a25c737bd9edebf5c6c8d250935dfe7fb513aaf6354d0a591d6b22cd26bda",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "da499383834048749c9c5ea1bb408226",
+      "filename": "03925_Vlad.jpg",
+      "path": "da499383834048749c9c5ea1bb408226.jpg",
+      "sha256": "0d414ec5d81fea69b4f247a9cc47e2ef5bc9f62829b821a980d8f59347eb0cb9",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "c3fb87078cfa4b5288130374e25000ee",
+      "filename": "04070_Vlad.jpg",
+      "path": "c3fb87078cfa4b5288130374e25000ee.jpg",
+      "sha256": "e3e834321e0cdee1cdd64d2c018a9a5c0ea60adfd6c61fea828d78933e35f24f",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "545e78eeb4f24addbd58fbfc2bda9e53",
+      "filename": "04475_Vlad.jpg",
+      "path": "545e78eeb4f24addbd58fbfc2bda9e53.jpg",
+      "sha256": "d7ee6958b96451b0264550af58b7e7e94cf0b884d2089b36aea5c3cdb63d26cb",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "cff7647da1194f5aadab3c84bc536539",
+      "filename": "04547_Vlad.jpg",
+      "path": "cff7647da1194f5aadab3c84bc536539.jpg",
+      "sha256": "1b4444c5cb17abbd1621ca3c0a3e4b8dbde4de249ee32bfa65a6fe8cb06b1e81",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "88df12acce1946e5958cff9f5db70ac3",
+      "filename": "04585_Vlad.jpg",
+      "path": "88df12acce1946e5958cff9f5db70ac3.jpg",
+      "sha256": "a9754a5aa470a6eca7157cf8816a29cd42ec41940871839e1f1c1a29caaee80f",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "20383697440946ca8a20bbf28e2743ab",
+      "filename": "04658_Vlad.jpg",
+      "path": "20383697440946ca8a20bbf28e2743ab.jpg",
+      "sha256": "0c42a49238d193a4aebb5915cec722b535944874754d4e20a7560443f301fa1d",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "e9997f14874445a3b4f911c384066d4d",
+      "filename": "04766_Vlad.jpg",
+      "path": "e9997f14874445a3b4f911c384066d4d.jpg",
+      "sha256": "f7adc915ee922091d791840b3529205aff78a9d25bc5497ca8d5c20dac59a356",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "36c5b2da406f4344b8656c93709aaaf6",
+      "filename": "04841_Vlad.jpg",
+      "path": "36c5b2da406f4344b8656c93709aaaf6.jpg",
+      "sha256": "ef3e613e290406dfd69a59dbb6cd691aa5fce48ec9608be7aa9bbb50b30f5f7c",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "fb8516f98e4f416f91a49af6d780baa0",
+      "filename": "04985_Vlad.jpg",
+      "path": "fb8516f98e4f416f91a49af6d780baa0.jpg",
+      "sha256": "8cdc94f66ac7715de65f23030dab7095a576f3284a1bb121bd3e20d2be9e1f6c",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "ac1ef5b6bd3647f9aa26e0e1075b9ea9",
+      "filename": "05165_Vlad.jpg",
+      "path": "ac1ef5b6bd3647f9aa26e0e1075b9ea9.jpg",
+      "sha256": "2af56ef6e639d25e04dd6cf78abe11a0478dd581ebd4dd22c3ba6377ca58a756",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "c07ce5143db646e6bdb570a18abc8259",
+      "filename": "05200_Vlad.jpg",
+      "path": "c07ce5143db646e6bdb570a18abc8259.jpg",
+      "sha256": "970c43215c332db4409f99b689bb6d8f7aa41d749abea86ed352dbc2e4172867",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "frame_id": "354d23fb0ff34e9dbd3105ee0036071a",
+      "filename": "05311_Vlad.jpg",
+      "path": "354d23fb0ff34e9dbd3105ee0036071a.jpg",
+      "sha256": "c41dfb4068963115bd3eab6ca21717e0d7400bba25734b62d3e25e12eba6280e",
+      "width": 1600,
+      "height": 1067
+    }
+  ]
+}

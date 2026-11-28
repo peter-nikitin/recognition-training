@@ -22,3 +22,5 @@ docker compose -f label-studio/compose.yaml up -d
 [Спецификация пилота](label-studio/SPEC.md)
 
 [Запуск OCR из Label Studio](label-studio/ML-BACKEND.md)
+
+[Полный прогон и оценка Крылатского](datasets/krylatskoye-helmet-100/README.md)

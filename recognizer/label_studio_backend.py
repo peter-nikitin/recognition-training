@@ -11,33 +11,10 @@ from starlette.responses import JSONResponse
 from starlette.routing import Route
 
 from recognizer.context_ocr import ContextOCR
+from recognizer.label_studio_format import prediction
 
 
 MODEL_VERSION = "PP-OCRv5 · Поиск текста + 20% · live v1"
-
-
-def prediction(width, height, readings):
-    result = []
-    for index, reading in enumerate(readings):
-        left, top, right, bottom = reading.box
-        if not (0 <= left < right <= width and 0 <= top < bottom <= height):
-            raise ValueError(f"Invalid OCR box: {reading.box}")
-        geometry = {
-            "x": 100 * left / width,
-            "y": 100 * top / height,
-            "width": 100 * (right - left) / width,
-            "height": 100 * (bottom - top) / height,
-            "rotation": 0,
-        }
-        shared = dict(id=f"ocr-{index}", to_name="image", original_width=width,
-                      original_height=height, image_rotation=0)
-        result.extend((
-            dict(**shared, from_name="bib_region", type="rectanglelabels",
-                 value={**geometry, "rectanglelabels": ["Читаемый номер"]}),
-            dict(**shared, from_name="bib_number", type="textarea",
-                 value={**geometry, "text": [reading.number]}),
-        ))
-    return dict(model_version=MODEL_VERSION, result=result)
 
 
 def create_app(ocr, photos_dir, geometry):
@@ -55,7 +32,10 @@ def create_app(ocr, photos_dir, geometry):
                for frame_id in frame_ids):
             return JSONResponse({"error": "Expected a Krylatskoye holdout frame_id"}, status_code=422)
         results = [
-            prediction(*ocr.read(photos_dir / f"{frame_id}.jpg", geometry[frame_id]["plates"]))
+            prediction(
+                *ocr.read(photos_dir / f"{frame_id}.jpg", geometry[frame_id]["plates"]),
+                model_version=MODEL_VERSION,
+            )
             for frame_id in frame_ids
         ]
         return JSONResponse({"results": results})
