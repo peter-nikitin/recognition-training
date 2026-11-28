@@ -69,13 +69,16 @@ class ContextOCR:
     def read(self, photo: Path, proposals: list) -> tuple[int, int, list[Reading]]:
         with Image.open(photo) as source:
             image = source.convert("RGB")
+        return *image.size, self.read_image(image, proposals)
+
+    def read_image(self, image: Image.Image, proposals: list) -> list[Reading]:
         readings = []
         for index, proposal in enumerate(proposals):
             bounds = crop_bounds(proposal["box"], *image.size)
             padded = crop_bounds(bounds, *image.size, padding=0.20)
             bgr = np.asarray(image.crop(padded))[:, :, ::-1].copy()
             readings.extend(self._read_crop(bgr, *padded[:2], index))
-        return *image.size, readings
+        return readings
 
     def _read_crop(self, bgr, left, top, proposal_index):
         original = self.engine.load_img(bgr)

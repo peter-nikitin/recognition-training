@@ -20,6 +20,37 @@ RUN=kr-helmet-context20-001
 
 Команда сохраняет результаты всех кадров, включая кадры без принятых чтений. В предсказания входят идентификатор запуска, ревизия Git, контрольные суммы исходников, входов и моделей, параметры и время. Отчёт хранит контрольные суммы предсказаний и эталона и результаты по кадрам. Для нового запуска выбери новый `RUN`. Файлы с результатами хранятся в локальной папке `runs/`.
 
+## От JPEG до номера
+
+Для полной цепочки установи зависимости командой `.venv/bin/python -m pip install -r recognizer/detector-requirements.txt`. В каталоге, указанном в `--detector-models-dir`, должны быть два файла:
+
+- `object_detection_yolox_2022nov.onnx` из `photo-prjct-experiments/apparel-prototype/runs/models/`. Он находит велосипедистов и велосипеды.
+- `p2.pth` из `photo-prjct/var/bib-search/bib-plate-rider-sputnik-001/models/`. Он выделяет таблички в найденных областях. При отсутствии людей детектор обрабатывает весь кадр.
+
+Контрольные суммы этих файлов проверяются при запуске. На Mac проверка выполнялась на CPU.
+
+```sh
+DETECTOR_MODELS=/absolute/path/to/detector-models
+RUN=kr-helmet-full-001
+.venv/bin/python -m recognizer.holdout run --run-id "$RUN" \
+  --photos-dir "$BIB_ARCHIVE/krylatskoye-helmet-holdout-100/photos" \
+  --models-dir "$BIB_ARCHIVE/ocr-extra-holdout-100/runtime/models" \
+  --detector-models-dir "$DETECTOR_MODELS"
+.venv/bin/python -m recognizer.holdout evaluate \
+  --predictions "runs/$RUN/predictions.json" --output "runs/$RUN/evaluation.json"
+```
+
+С `--detector-models-dir` рамки и время каждого этапа записываются в новый прогон. Оценка берёт рамки из этого прогона. Команда без флага воспроизводит контроль с архивной геометрией.
+
+Для произвольных JPEG можно использовать команду `jpeg_pipeline`. Она принимает один или несколько файлов и сохраняет рамки и номера в JSON в пикселях декодированного изображения.
+
+```sh
+.venv/bin/python -m recognizer.jpeg_pipeline \
+  --detector-models-dir "$DETECTOR_MODELS" \
+  --models-dir "$BIB_ARCHIVE/ocr-extra-holdout-100/runtime/models" \
+  --output readings.json frame.jpg
+```
+
 ## Загрузка в Label Studio
 
 Кадры должны быть уже импортированы в проект с `data.frame_id`. Передай значение заголовка авторизации в переменной `LABEL_STUDIO_TOKEN` в формате `Bearer …` или `Token …`, в зависимости от доступного типа токена.

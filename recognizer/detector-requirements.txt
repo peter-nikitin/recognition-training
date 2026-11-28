@@ -1,0 +1,10 @@
+numpy==2.5.5
+onnxruntime==1.29.0
+pillow==12.0.0
+rapidocr==3.9.2
+starlette==1.10.0
+uvicorn==0.54.0
+opencv-python==5.1.0.95
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.218

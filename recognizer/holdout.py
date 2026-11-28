@@ -20,6 +20,7 @@ from recognizer.label_studio_sync import LabelStudio, publish
 ROOT = Path(__file__).resolve().parent.parent
 HOLDOUT = ROOT / "datasets" / "krylatskoye-helmet-100"
 ALGORITHM = "PP-OCRv5-context20"
+DETECTION_ALGORITHM = "YOLOX-YOLO26nP2-PP-OCRv5-context20"
 
 
 def read_json(path):
@@ -28,6 +29,11 @@ def read_json(path):
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def structure_digest(value):
+    packed = json.dumps(value, sort_keys=True, separators=(",", ":")).encode()
+    return hashlib.sha256(packed).hexdigest()
 
 
 def write_json(path, value):
@@ -51,10 +57,12 @@ def run(args):
     manifest_path = args.holdout / "manifest.json"
     geometry_path = args.holdout / "geometry.json"
     manifest = read_json(manifest_path)
-    geometry = read_json(geometry_path)
     frame_ids = [frame["frame_id"] for frame in manifest["frames"]]
-    if len(frame_ids) != len(set(frame_ids)) or set(frame_ids) != set(geometry):
-        raise ValueError("Manifest and geometry must have the same unique frame IDs")
+    if len(frame_ids) != len(set(frame_ids)):
+        raise ValueError("Manifest must have unique frame IDs")
+    geometry = {} if args.detector_models_dir else read_json(geometry_path)
+    if not args.detector_models_dir and set(frame_ids) != set(geometry):
+        raise ValueError("Manifest and geometry must have the same frame IDs")
     photos_dir = args.photos_dir.resolve(strict=True)
     photos = {}
     for frame in manifest["frames"]:
@@ -65,40 +73,60 @@ def run(args):
 
     source_files = ("context_ocr.py", "holdout.py", "holdout_metrics.py", "ocr_config.json")
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
-    source_hashes = {name: digest(ROOT / "recognizer" / name) for name in source_files}
+    package_names = ("rapidocr", "onnxruntime", "pillow", "numpy")
+    model_hashes = MODEL_HASHES
+    detector = None
     started = datetime.now(timezone.utc).isoformat()
     start = perf_counter()
+    if args.detector_models_dir:
+        from recognizer.jpeg_pipeline import recognize
+        from recognizer.plate_detector import (
+            DETECTOR_HASHES, PLATE_THRESHOLD, RIDER_THRESHOLD, PlateDetector,
+        )
+
+        source_files += ("jpeg_pipeline.py", "plate_detector.py")
+        package_names += ("torch", "torchvision", "ultralytics", "opencv-python")
+        model_hashes = {**MODEL_HASHES, **DETECTOR_HASHES}
+        detector = PlateDetector(args.detector_models_dir)
+    source_hashes = {name: digest(ROOT / "recognizer" / name) for name in source_files}
     engine = ContextOCR(args.models_dir)
     frames = {}
     for frame in manifest["frames"]:
         frame_id = frame["frame_id"]
         tick = perf_counter()
-        width, height, readings = engine.read(photos[frame_id], geometry[frame_id]["plates"])
+        if detector:
+            result = recognize(photos[frame_id], detector, engine)
+            geometry[frame_id] = result.pop("geometry")
+        else:
+            width, height, readings = engine.read(photos[frame_id], geometry[frame_id]["plates"])
+            result = {"width": width, "height": height, "readings": [asdict(r) for r in readings]}
+        width, height = result["width"], result["height"]
         if (width, height) != (frame["width"], frame["height"]):
             raise ValueError(f"Photo dimensions differ from manifest: {frame['path']}")
         frames[frame_id] = {
             "filename": frame["filename"],
-            "width": width,
-            "height": height,
+            **result,
             "elapsed_ms": round((perf_counter() - tick) * 1000, 3),
-            "readings": [asdict(reading) for reading in readings],
         }
     document = {
         "schema_version": 1,
         "run_id": args.run_id,
-        "algorithm": ALGORITHM,
+        "algorithm": DETECTION_ALGORITHM if detector else ALGORITHM,
         "git_revision": revision,
         "source_sha256": source_hashes,
-        "package_versions": {name: version(name) for name in ("rapidocr", "onnxruntime", "pillow", "numpy")},
-        "model_sha256": MODEL_HASHES,
+        "package_versions": {name: version(name) for name in package_names},
+        "model_sha256": model_hashes,
         "dataset_id": manifest["dataset_id"],
         "manifest_sha256": digest(manifest_path),
-        "geometry_sha256": digest(geometry_path),
+        "geometry_sha256": structure_digest(geometry) if detector else digest(geometry_path),
         "parameters": {"crop_padding_per_side": 0.20, "min_confidence": 0.50},
         "started_at": started,
         "elapsed_ms": round((perf_counter() - start) * 1000, 3),
         "frames": frames,
     }
+    if detector:
+        document["geometry"] = geometry
+        document["parameters"].update(rider_threshold=RIDER_THRESHOLD, plate_threshold=PLATE_THRESHOLD)
     write_json(output, document)
     print(f"{len(frames)} frames, {sum(len(f['readings']) for f in frames.values())} readings → {output}")
 
@@ -108,10 +136,18 @@ def score(args):
     manifest_path = args.holdout / "manifest.json"
     geometry_path = args.holdout / "geometry.json"
     reference_path = args.holdout / "reference.json"
-    if run_document["manifest_sha256"] != digest(manifest_path) or run_document["geometry_sha256"] != digest(geometry_path):
-        raise ValueError("Run was produced using a different manifest or geometry")
+    if run_document["manifest_sha256"] != digest(manifest_path):
+        raise ValueError("Run was produced using a different manifest")
+    if "geometry" in run_document:
+        geometry = run_document["geometry"]
+        geometry_checksum = structure_digest(geometry)
+    else:
+        geometry = read_json(geometry_path)
+        geometry_checksum = digest(geometry_path)
+    if run_document["geometry_sha256"] != geometry_checksum:
+        raise ValueError("Run geometry does not match its checksum")
     reference = read_json(reference_path)
-    report = evaluate(run_document, reference, read_json(geometry_path))
+    report = evaluate(run_document, reference, geometry)
     report["predictions_sha256"] = digest(args.predictions)
     report["reference_sha256"] = digest(reference_path)
     write_json(args.output, report)
@@ -125,6 +161,7 @@ def main():
     runner.add_argument("--run-id", required=True)
     runner.add_argument("--photos-dir", type=Path, required=True)
     runner.add_argument("--models-dir", type=Path, required=True)
+    runner.add_argument("--detector-models-dir", type=Path, help="Compute geometry from JPEGs")
     runner.add_argument("--holdout", type=Path, default=HOLDOUT)
     runner.add_argument("--output-dir", type=Path, default=ROOT / "runs")
     runner.set_defaults(handler=run)
